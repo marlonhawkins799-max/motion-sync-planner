@@ -1,9 +1,0 @@
-{
-  "name": "Claymation AI",
-  "description": "Cross-platform mobile app that transforms images and videos into claymation animations using AI.",
-  "requestFramePermissions": [
-    "camera",
-    "microphone",
-    "geolocation"
-  ]
-}
